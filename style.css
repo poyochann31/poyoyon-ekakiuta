@@ -1,0 +1,62 @@
+*{box-sizing:border-box}
+:root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#30283a;background:#f7f3fb}
+body{margin:0;min-height:100vh}
+button,input,textarea{font:inherit}
+button{border:0;border-radius:12px;padding:13px 18px;background:#7652a8;color:#fff;font-weight:700;cursor:pointer}
+button:disabled{opacity:.42;cursor:not-allowed}
+button.secondary{background:#eee7f5;color:#49375d}
+button.danger{background:#a94363}
+button.small{padding:8px 12px;font-size:.9rem;min-width:auto}
+.app{max-width:900px;margin:auto;padding:18px 16px 30px}
+.site-header{text-align:center;padding:10px 0 20px}
+.brand{font-weight:900;font-size:clamp(1.55rem,5vw,2.1rem);color:#67428f;letter-spacing:.04em}
+.sub-brand{margin-top:5px;color:#866ca1;font-size:.95rem}
+.view{background:#fff;border:1px solid #eee6f5;border-radius:20px;padding:clamp(16px,4vw,28px);min-height:250px;box-shadow:0 8px 28px #4b2d6410}
+.site-footer{text-align:center;color:#9b8ba9;font-size:.78rem;padding:18px}
+h1,h2,h3{color:#604080;margin-top:0}
+h1{font-size:1.45rem}h2{font-size:1.18rem}
+p{line-height:1.7}
+.center{text-align:center}
+.welcome{padding:28px 8px 22px;line-height:1.9}
+.welcome .welcome-title{font-size:1.25rem;font-weight:800;color:#68458e}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:14px 0 28px}
+.actions button{min-width:170px}
+.member-list{border-top:1px solid #eee7f4;padding-top:18px}
+.member-list h2{font-size:1rem;text-align:center}
+.member-names{display:flex;gap:8px 14px;flex-wrap:wrap;justify-content:center;color:#69577b}
+.member-names span{overflow-wrap:anywhere}
+.field{display:grid;gap:7px;margin:15px 0}
+.field label{font-weight:700;color:#554365}
+input,textarea{width:100%;padding:13px 14px;border:1px solid #d9cfe3;border-radius:10px;background:#fff;color:#30283a}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid #b79bd4;border-color:#8c69b1}
+.help{font-size:.86rem;color:#82758e}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row>*{flex:1;min-width:100px}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:15px}
+.status{display:inline-block;background:#f0e9f7;color:#69458c;border-radius:999px;padding:5px 11px;font-size:.85rem;font-weight:700}
+.canvas-wrap{width:min(100%,620px);margin:12px auto}
+#drawing-canvas{display:block;width:100%;aspect-ratio:1/1;background:#fff;border:2px solid #d8d1df;border-radius:4px;touch-action:none}
+.canvas-buttons{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.log-box{margin-top:24px;border-top:1px solid #eee7f4;padding-top:14px}
+.log-box h3{font-size:.98rem}
+.log-line{font-size:.9rem;color:#786a84;padding:3px 0}
+.submission-card{border:1px solid #eee7f4;border-radius:14px;padding:13px;margin:14px 0}
+.submission-card img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain;background:#fff;cursor:zoom-in;border-radius:6px}
+.submission-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#756783;font-size:.88rem;margin-top:8px}
+.answer{font-size:1.1rem;font-weight:800;color:#533572;margin-top:8px;overflow-wrap:anywhere;white-space:pre-wrap}
+.empty{padding:35px 10px;text-align:center;color:#85788f}
+hr{border:0;border-top:1px solid #eee7f4;margin:22px 0}
+.room-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;border-bottom:1px solid #eee7f4;padding:12px 0}
+.room-info{font-size:.9rem;color:#746782}
+.room-actions{display:flex;gap:6px;flex-wrap:wrap}
+.notice{background:#f7f1fc;border-radius:12px;padding:12px 14px;color:#654b7b;line-height:1.6;margin:12px 0}
+.modal-backdrop{position:fixed;inset:0;background:#17101f99;display:grid;place-items:center;padding:18px;z-index:20}
+.modal{background:#fff;border-radius:16px;padding:22px;max-width:420px;width:100%;box-shadow:0 15px 60px #0003}
+.modal h2{margin-bottom:10px}
+.modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:18px;flex-wrap:wrap}
+.image-modal img{max-width:min(94vw,900px);max-height:86vh;object-fit:contain;background:#fff}
+.image-modal{background:#120d18ee}
+.loading{text-align:center;padding:55px 10px;color:#8c7c99}
+@media(max-width:520px){.room-row{grid-template-columns:1fr}.room-actions button{flex:1}.canvas-buttons button{flex:1;min-width:100px}}
+@media(min-width:700px){.view{padding:28px 34px}}
